@@ -13,7 +13,7 @@ While the cluster is now ready, we still need to do all the hardware parts befor
 This is the second out of 3 of this posts series:
 - [Part 1: Network Booting](/2026/09/13/overengineering-a-mirror-or-how-i-pxe-booted-a-k3s-cluster/)
 - Part 2: Hardware Setup
-- Part 3: K8s Deployment
+- [Part 3: K8s Deployment](/2026/11/26/overengineering-a-mirror-or-how-i-pxe-booted-a-k3s-cluster-part-3/)
 
 ## Getting video from the Kinect
 

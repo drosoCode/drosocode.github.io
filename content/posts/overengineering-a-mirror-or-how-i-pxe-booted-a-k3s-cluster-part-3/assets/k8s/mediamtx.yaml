@@ -49,8 +49,7 @@ metadata:
   labels:
     cilium-lb: lan-main
   annotations:
-    lbipam.cilium.io/sharing-key: lan
-    lbipam.cilium.io/sharing-cross-namespace: "*"
+    lbipam.cilium.io/ips: "10.10.200.4"
 spec:
   ports:
     - protocol: TCP
@@ -59,4 +58,7 @@ spec:
   selector:
     app: mediamtx
   type: LoadBalancer
-  loadBalancerClass: io.cilium/l2-announcer
+  loadBalancerClass: io.cilium/bgp-control-plane
+  externalTrafficPolicy: Local
+  ipFamilies:
+    - IPv4

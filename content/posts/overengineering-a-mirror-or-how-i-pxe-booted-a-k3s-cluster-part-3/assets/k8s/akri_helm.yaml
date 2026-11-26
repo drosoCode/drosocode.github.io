@@ -26,6 +26,8 @@ spec:
   values :
     agent:
       full: true
+      host:
+        udev: /run/udev
       tolerations:
         - key: droso/target-type
           operator: Equal
